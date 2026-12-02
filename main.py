@@ -1,5 +1,5 @@
-# Writes the entry text for its make.fun bounty to
-# /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+# Entry program for the Houseplant's Complaint bounty: writes the line
+# to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import os
 
 TEXT = 'Day 7 without water. I have begun photosynthesizing out of spite and naming the dust. Even the cactus looks worried. A hose would be nice.'
